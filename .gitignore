@@ -1,0 +1,7 @@
+datasets/
+weights/
+runs/
+*.zip
+*.pt
+*.engine
+__pycache__/
