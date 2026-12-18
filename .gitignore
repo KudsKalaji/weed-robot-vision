@@ -5,3 +5,5 @@ runs/
 *.pt
 *.engine
 __pycache__/
+
+.venv/
