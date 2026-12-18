@@ -1,0 +1,6 @@
+path: /content/weed-robot-vision/datasets/processed
+train: images/train
+val: images/val
+names:
+0: Crop
+1: Weed
